@@ -1,15 +1,58 @@
-# CORNERS DETECTION
+# Harris Corner Detection: Parameter Effects and Feature Matching
+
+---
+
+## 🚀 How to Run
+
+1. **Clone this repository**
+   ```bash
+   git clone https://github.com/yourusername/harris-corner-detection.git
+   cd harris-corner-detection
+
+2. **Create a virtual environment (recommended)**
+
+   * **On Windows**
+
+     ```bash
+     python -m venv cv_env
+     cv_env\Scripts\activate
+     ```
+   * **On macOS / Linux**
+
+     ```bash
+     python3 -m venv cv_env
+     source cv_env/bin/activate
+     ```
+
+3. **Install required packages**
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Run the notebook or script**
+
+   ```bash
+   jupyter notebook
+   ```
+
+   or
+
+   ```bash
+   python main.py
+   ```
+
+
 
 ------
 
-~~~markdown
 # Explanation of Key Parts in the `extract_harris` Function
 
 - **Gradient computation:**  
   ```python
   Ix = signal.convolve2d(img, sobel_x, ...)
   Iy = signal.convolve2d(img, sobel_y, ...)
-~~~
+
 
 Sobel filters compute the image gradients in (x) and (y), used to measure intensity changes and form the structure tensor.
 
