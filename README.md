@@ -1,12 +1,11 @@
 # 🧩 Abstract — Harris Corner Detection
 
-This project analyzes the Harris corner detection algorithm, focusing on the influence of key parameters — the Harris constant \(k\), smoothing scale \(\sigma\), and detection threshold \(T\).  
-Gradients are computed using Sobel filters, combined into a second-moment matrix, and used to derive the corner response  
-\[
-R = \det(M) - k(\operatorname{trace}M)^2.
-\]
-A relative threshold \(T = 0.01R_{\max}\) provides robust, contrast-invariant detection.  
-Larger \(\sigma\) values improve stability by smoothing noise, while higher \(k\) suppresses edge-like responses.  
-Results show that properly tuned parameters yield sparse, accurate, and repeatable corner detections.
+This project explores the Harris corner detector and how its parameters affect results.  
+Gradients are computed with Sobel filters, smoothed with a Gaussian, and used to form the Harris response:
 
+**R = det(M) – k × (trace(M))²**
+
+A relative threshold (`T = 0.01 × R_max`) gives stable, contrast-adaptive detections.  
+Increasing **σ** smooths noise for cleaner corners, while higher **k** reduces false edge detections.  
+Proper tuning yields fewer, more accurate, and repeatable corners.
 ![Harris Corner Detection Example](./corner-detection/doc/6/match_ratio.png)
